@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this preprint when using its proof or classification."
+title: "Nonexistence of a circulant weighing matrix of order 182 and weight 144"
+authors:
+  - family-names: Barbier
+    given-names: Luis
+    affiliation: FRONTIER
+version: "1.0"
+date-released: 2026-12-17
+preferred-citation:
+  type: unpublished
+  title: "Nonexistence of a circulant weighing matrix of order 182 and weight 144"
+  authors:
+    - family-names: Barbier
+      given-names: Luis
+      affiliation: FRONTIER
+  year: 2026
+  notes: "Preprint for review"
